@@ -1,0 +1,28 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: url("/Images/sunset-1920.png") center center / cover no-repeat;
+  height: 100vh;
+  font-family: 'Exo 2', sans-serif;
+}
+
+.name-box {
+  position: absolute;
+  top: 20%;          /* adjust vertical position */
+  left: 25%;         /* adjust horizontal position */
+  transform: translate(-50%, -50%); /* keeps it centered relative to those coords */
+  font-weight: 700;
+  font-size: 8rem;
+  font-family: 'Exo 2', sans-serif;
+  color: white;
+  text-align: center;        /* centers name + subtitle */
+  text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}
+
+.name-box .subtitle {
+  font-size: 1.2rem;         /* smaller than main title */
+  font-weight: 400;
+  margin-top: 10px;          /* spacing below name */
+  letter-spacing: 1px;       /* optional: makes text feel sleek */
+  opacity: 0.8;              /* slightly muted to not compete with name */
+}
